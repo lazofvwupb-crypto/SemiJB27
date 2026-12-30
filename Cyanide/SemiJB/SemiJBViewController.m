@@ -110,6 +110,14 @@
     [stack addArrangedSubview:self.closeButton];
 }
 
+
+- (void)viewDidAppear:(BOOL)animated {
+    [super viewDidAppear:animated];
+    if (![SemiJBManager isActivated] && [SemiJBManager isVulnerableIOS] && [SemiJBManager matchedProfile]) {
+        [self activateTapped];
+    }
+}
+
 - (void)refreshStatus {
     BOOL active = [SemiJBManager isActivated];
     NSDictionary *profile = [SemiJBManager matchedProfile];

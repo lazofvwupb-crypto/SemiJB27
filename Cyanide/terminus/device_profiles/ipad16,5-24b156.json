@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "machine": "iPad16,5",
+  "build": "24B156",
+  "status": "runtime-derived",
+  "note": "iPad16,5 / 24B156 (iPadOS 27.2.1). Terminus in this build derives the target layout at runtime from the exact kernelcache; this record only gates SemiJBManager profile matching."
+}
